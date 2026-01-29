@@ -1,0 +1,5 @@
+{
+  "name": "NTUMods Optimizer Demo",
+  "description": "A React application to demonstrate the NTUMods Optimizer feature, allowing users to select courses, block time slots, and generate optimized schedules.",
+  "requestFramePermissions": []
+}
